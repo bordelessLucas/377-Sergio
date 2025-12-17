@@ -48,12 +48,6 @@ const DespesasList = ({ despesas, condominioId }: DespesasListProps) => {
             : { label: 'Variável', class: 'badge-variavel' };
     };
 
-    // Gerar lista de meses para o filtro
-    const meses = Array.from({ length: 12 }, (_, i) => {
-        const date = new Date();
-        date.setMonth(date.getMonth() - i);
-        return date.toISOString().slice(0, 7);
-    });
 
     return (
         <div className="despesas-list">
