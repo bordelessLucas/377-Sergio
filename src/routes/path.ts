@@ -4,4 +4,6 @@ export const paths = {
     register: '/register',
     dashboard: '/dashboard',
     editProfile: '/profile/edit',
+    condominios: '/condominios',
+    despesas: '/despesas',
 }

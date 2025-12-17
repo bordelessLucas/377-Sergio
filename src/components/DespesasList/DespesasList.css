@@ -1,0 +1,157 @@
+.despesas-list {
+    margin-bottom: 2rem;
+}
+
+.despesas-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.filtros {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.filtro-select,
+.filtro-input {
+    padding: 0.5rem 1rem;
+    border: 2px solid #e5e7eb;
+    border-radius: 8px;
+    font-size: 0.875rem;
+    color: #2F2F2F;
+    background: #ffffff;
+    transition: all 0.2s ease;
+}
+
+.filtro-select:focus,
+.filtro-input:focus {
+    outline: none;
+    border-color: #7CFC00;
+    box-shadow: 0 0 0 3px rgba(124, 252, 0, 0.1);
+}
+
+.filtro-input {
+    min-width: 150px;
+}
+
+.despesas-empty {
+    text-align: center;
+    padding: 3rem;
+    color: #808080;
+    background: #ffffff;
+    border-radius: 12px;
+}
+
+.despesas-table-container {
+    background: #ffffff;
+    border-radius: 12px;
+    overflow-x: auto;
+    box-shadow: 0 2px 8px rgba(47, 47, 47, 0.1);
+}
+
+.despesas-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.despesas-table thead {
+    background: rgba(124, 252, 0, 0.1);
+}
+
+.despesas-table th {
+    padding: 1rem;
+    text-align: left;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #2F2F2F;
+    border-bottom: 2px solid #e5e7eb;
+}
+
+.despesas-table td {
+    padding: 1rem;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 0.875rem;
+    color: #2F2F2F;
+}
+
+.despesas-table tbody tr:hover {
+    background: rgba(124, 252, 0, 0.05);
+}
+
+.despesas-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.valor-cell {
+    font-weight: 600;
+    color: #2F2F2F;
+}
+
+.badge {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.badge-pendente {
+    background: rgba(124, 252, 0, 0.2);
+    color: #2F2F2F;
+}
+
+.badge-pago {
+    background: rgba(16, 185, 129, 0.2);
+    color: #10b981;
+}
+
+.badge-vencido {
+    background: rgba(220, 38, 38, 0.2);
+    color: #dc2626;
+}
+
+.badge-cancelado {
+    background: rgba(107, 114, 128, 0.2);
+    color: #6b7280;
+}
+
+.badge-fixa {
+    background: rgba(59, 130, 246, 0.2);
+    color: #3b82f6;
+}
+
+.badge-variavel {
+    background: rgba(168, 85, 247, 0.2);
+    color: #a855f7;
+}
+
+@media (max-width: 768px) {
+    .despesas-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filtros {
+        flex-direction: column;
+    }
+
+    .filtro-select,
+    .filtro-input {
+        width: 100%;
+    }
+
+    .despesas-table {
+        font-size: 0.75rem;
+    }
+
+    .despesas-table th,
+    .despesas-table td {
+        padding: 0.5rem;
+    }
+}
+
